@@ -2,7 +2,7 @@
 //  AccountView.swift
 //  Runr
 //
-//  Created by Paul Vilau on 10.11.2025.
+//  Created by Paul Vilau on 06.11.2025.
 //
 
 import SwiftUI
