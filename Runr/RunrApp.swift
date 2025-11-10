@@ -9,9 +9,15 @@ import SwiftUI
 
 @main
 struct RunrApp: App {
+    @StateObject private var locationManager = LocationManager()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(locationManager)
         }
     }
 }
+
+
+
